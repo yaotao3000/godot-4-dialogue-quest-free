@@ -1,0 +1,109 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://sample.tres" id="theme"]
+[ext_resource type="Script" path="res://sample.gd" id="script"]
+[ext_resource type="Script" path="res://geometry_chart.gd" id="chart"]
+
+[node name="Sample" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("theme")
+script = ExtResource("script")
+
+[node name="Paper" type="ColorRect" parent="."]
+unique_name_in_owner = true
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 936.0
+offset_bottom = 576.0
+color = Color(1.0000, 0.9686, 0.8902, 1)
+mouse_filter = 2
+
+[node name="Chart" type="Control" parent="."]
+unique_name_in_owner = true
+offset_left = 42.0
+offset_top = 42.0
+offset_right = 370.0
+offset_bottom = 357.0
+script = ExtResource("chart")
+mouse_filter = 2
+
+[node name="Quest" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = 42.0
+offset_top = 372.0
+offset_right = 377.0
+offset_bottom = 410.0
+text = "Field journal"
+theme_override_font_sizes/font_size = 24
+theme_override_colors/font_color = Color(0.1255, 0.2980, 0.3020, 1)
+autowrap_mode = 3
+
+[node name="Journal" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = 42.0
+offset_top = 414.0
+offset_right = 367.0
+offset_bottom = 515.0
+text = "Waiting for a route across the river."
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.1255, 0.2314, 0.2314, 1)
+autowrap_mode = 3
+
+[node name="Title" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = 398.0
+offset_top = 48.0
+offset_right = 913.0
+offset_bottom = 118.0
+text = "Ferry dispatch"
+theme_override_font_sizes/font_size = 40
+theme_override_colors/font_color = Color(0.1255, 0.2980, 0.3020, 1)
+autowrap_mode = 3
+
+[node name="Speaker" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = 399.0
+offset_top = 144.0
+offset_right = 901.0
+offset_bottom = 179.0
+text = "Mara · ferry keeper"
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.1255, 0.2314, 0.2314, 1)
+autowrap_mode = 3
+
+[node name="Line" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = 399.0
+offset_top = 190.0
+offset_right = 885.0
+offset_bottom = 303.0
+text = "The bell rope snapped in the storm. How will you get the post across?"
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.1255, 0.2314, 0.2314, 1)
+autowrap_mode = 3
+
+[node name="First" type="Button" parent="."]
+unique_name_in_owner = true
+offset_left = 398.0
+offset_top = 325.0
+offset_right = 906.0
+offset_bottom = 379.0
+text = "Offer a lantern signal"
+
+[node name="Second" type="Button" parent="."]
+unique_name_in_owner = true
+offset_left = 398.0
+offset_top = 395.0
+offset_right = 906.0
+offset_bottom = 449.0
+text = "Wait for daylight"
+
+[node name="Restart" type="Button" parent="."]
+unique_name_in_owner = true
+offset_left = 398.0
+offset_top = 500.0
+offset_right = 623.0
+offset_bottom = 546.0
+text = "Restart conversation"
+
