@@ -1,6 +1,6 @@
 # Godot 4 Dialogue and Quest System (Free Project)
 A runnable MIT-licensed Godot 4.6 branching dialogue and quest journal example with geometric placeholder art.
-For the illustrated edition, see [Dialogue & Quest Flow ($6.93 during the launch sale)](https://yaotao3000.itch.io/dialogue-choice-icons) or [all eight Godot systems ($29.90 through Dec 19 at 4 PM UTC)](https://itch.io/s/230500/small-hours-godot-46-systems-launch-sale).
+For the illustrated edition, see [Dialogue & Quest Flow ($2.94 during the launch sale, $4.90 regular)](https://yaotao3000.itch.io/dialogue-choice-icons) or [all eight Godot systems ($14.90 through Dec 19 at 4 PM UTC)](https://itch.io/s/230500/small-hours-godot-46-systems-launch-sale).
 
 ![Godot 4.6 gameplay showing the lantern and daylight branches and the field journal updating](docs/demo.gif)
 
